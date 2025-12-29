@@ -1,0 +1,5 @@
+<title>SUPER SLOT</title>
+<button onclick="spin()">SPIN</button>
+<button onclick="autoPlay()">AUTO</button>
+<button onclick="maxBet()">MAX</button>
+<div class="admin" id="admin">
